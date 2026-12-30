@@ -1,0 +1,300 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8f5;
+  color: #263b35;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navigation */
+
+.navbar {
+  background: #163b35;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 25px;
+}
+
+.navbar div {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+}
+
+.navbar a:hover {
+  color: #e9a43b;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 400px;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+button {
+  background: #e9a43b;
+  color: #163b35;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #d58e26;
+}
+
+/* Seasons */
+
+.seasons {
+  padding: 45px 25px;
+  text-align: center;
+}
+
+.seasons h2 {
+  margin-bottom: 30px;
+}
+
+.season-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.season-card {
+  width: 230px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.season-card:hover {
+  transform: translateY(-7px);
+}
+
+.season-card h3 {
+  margin-bottom: 15px;
+}
+
+.season-card p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.summer {
+  background: #e9a43b;
+}
+
+.winter {
+  background: #4d91bd;
+}
+
+.monsoon {
+  background: #39836b;
+}
+
+.spring {
+  background: #d47791;
+}
+
+/* Forms */
+
+.form-container {
+  max-width: 430px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.form-container h1 {
+  margin-bottom: 10px;
+}
+
+.form-container p {
+  margin-bottom: 20px;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container input,
+.form-container select {
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.form-container label {
+  text-align: left;
+  font-weight: bold;
+}
+
+.form-container button {
+  margin-top: 10px;
+}
+
+.form-container a {
+  color: #39836b;
+}
+
+/* General pages */
+
+.page-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  line-height: 1.7;
+}
+
+.page-container h1,
+.page-container h2 {
+  margin-bottom: 20px;
+}
+
+/* Preferences */
+
+.preference-summary {
+  background: #e5eee8;
+  padding: 20px;
+  margin: 25px 0;
+  border-radius: 8px;
+}
+
+/* Destinations */
+
+.destination-container {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0 35px;
+}
+
+.destination-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 5px solid #39836b;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.destination-card h3 {
+  color: #39836b;
+  margin-bottom: 10px;
+}
+
+.destination-card p {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+
+footer {
+  background: #163b35;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar div {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .season-card {
+    width: 100%;
+  }
+
+  .form-container {
+    margin: 30px 15px;
+  }
+}
+.all-season-section {
+  margin-top: 40px;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.all-season-section h2 {
+  margin-bottom: 10px;
+  color: #39836b;
+}
+
+.all-season-section > p {
+  margin-bottom: 15px;
+}
+
+.all-season-section button {
+  margin-top: 10px;
+}
